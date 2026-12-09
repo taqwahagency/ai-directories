@@ -74,6 +74,7 @@ Sponsors: *[Altern AI](https://altern.ai)*, *[Productivity Directory](https://pr
 
 ## D 
 - [Dynamite AI](https://www.dynamite-ai.com/) - Yet another (FREE) AI Tools Directory.
+- - [directory.tools](https://directory.tools/) - Verified AI tools directory, every tool checked live with a visible last-checked date.
 
 ## E
 - [EliteAI Tools](https://eliteai.tools) - AI tools directory, exclusively featuring high-quality AI tools
